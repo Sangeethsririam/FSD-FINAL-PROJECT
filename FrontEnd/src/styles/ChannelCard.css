@@ -1,0 +1,45 @@
+.channel-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-radius: var(--border-radius);
+  padding: 1rem;
+  background-color: var(--background-color);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1rem;
+}
+
+.channel-card__avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.channel-card__info {
+  flex-grow: 1;
+}
+
+.channel-card__name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.channel-card__subscribers {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.channel-card__subscribe-button {
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.channel-card__subscribe-button:hover {
+  background-color: var(--primary-hover);
+}

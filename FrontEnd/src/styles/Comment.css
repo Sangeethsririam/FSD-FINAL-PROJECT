@@ -1,0 +1,20 @@
+.comment-item {
+  border-bottom: 1px solid #eee;
+  padding: 0.75rem 0;
+}
+
+.comment-item strong {
+  margin-right: 0.5rem;
+}
+
+.comment-item small {
+  color: #999;
+}
+
+.comment-item p {
+  margin: 0.25rem 0 0;
+}
+
+.comment-list {
+  margin-top: 1rem;
+}

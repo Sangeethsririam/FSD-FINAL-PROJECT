@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", "Arial", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+main {
+  flex: 1;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #909090;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #606060;
+}
+
+/* Light Theme (default) */
+:root {
+  --bg-color: #fff;
+  --text-color: #0f0f0f;
+  --sidebar-bg: #fff;
+  --sidebar-hover: #f2f2f2;
+  --sidebar-active: #e5e5e5;
+}
+
+/* Optional dark mode */
+body.dark {
+  --bg-color: #181818;
+  --text-color: #f9f9f9;
+  --sidebar-bg: #202020;
+  --sidebar-hover: #303030;
+  --sidebar-active: #383838;
+}

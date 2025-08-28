@@ -1,0 +1,24 @@
+.filter-buttons {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  overflow-x: auto;
+}
+
+.filter-buttons button {
+  background-color: transparent;
+  border: 1px solid var(--primary-color);
+  border-radius: 20px;
+  padding: 0.3rem 1rem;
+  color: var(--primary-color);
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button.active {
+  background-color: var(--primary-color);
+  color: white;
+}

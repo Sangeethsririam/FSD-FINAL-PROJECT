@@ -1,0 +1,8 @@
+:root {
+  --primary-color: #cc0000;
+  --primary-hover: #e60000;
+  --background-color: #fff;
+  --text-color: #0f0f0f;
+  --border-radius: 8px;
+  --font-main: 'Roboto', sans-serif;
+}

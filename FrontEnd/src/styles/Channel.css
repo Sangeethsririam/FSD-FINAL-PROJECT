@@ -1,0 +1,192 @@
+/* ===== Channel Page Layout ===== */
+.channel-page {
+  padding: 2rem;
+  color: #fff;
+  background-color: #181818;
+  min-height: 100vh;
+}
+
+.channel-page h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.channel-page p {
+  margin-bottom: 1rem;
+  color: #aaa;
+}
+
+.error {
+  color: #ff5555;
+  margin: 0.5rem 0;
+}
+
+/* ===== Forms ===== */
+.channel-form,
+.video-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  background: #202020;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.channel-form label,
+.video-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.channel-form input,
+.video-form input,
+.channel-form textarea,
+.video-form textarea {
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #303030;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.channel-form input:focus,
+.video-form input:focus,
+.channel-form textarea:focus,
+.video-form textarea:focus {
+  outline: 2px solid #ff4d4d;
+}
+
+.channel-form button,
+.video-form button {
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #ff4d4d;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background 0.2s;
+}
+
+.channel-form button:hover,
+.video-form button:hover {
+  background: #e64545;
+}
+
+/* Divider for optional first video section */
+.divider {
+  margin: 1.5rem 0;
+  border-top: 1px solid #333;
+}
+
+/* ===== Upload Card ===== */
+.upload-card {
+  margin-top: 2rem;
+  background: #202020;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.upload-card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  color: #fff;
+}
+
+/* ===== Videos Grid ===== */
+.videos-grid {
+  margin-top: 2rem;
+}
+
+.videos-grid h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.video-card {
+  background: #202020;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s;
+}
+
+.video-card:hover {
+  transform: translateY(-3px);
+}
+
+.video-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.video-meta {
+  padding: 0.8rem 1rem;
+}
+
+.video-meta h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.video-meta p {
+  font-size: 0.85rem;
+  color: #bbb;
+}
+
+.video-actions {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem 1rem;
+}
+
+.video-actions button {
+  flex: 1;
+  margin-right: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: #eee;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.video-actions button:last-child {
+  margin-right: 0;
+}
+
+.video-actions button:hover {
+  background: #444;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .channel-page {
+    padding: 1rem;
+  }
+
+  .video-list {
+    grid-template-columns: 1fr;
+  }
+
+  .channel-form,
+  .video-form {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,17 @@
+.home-container {
+  display: flex;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.home-main {
+  flex: 1;
+  margin-top: 10px;
+  margin-left: 70px;  
+  padding: 10px;
+  background: #fff; 
+}
+
+.video-section {
+  margin-top: 8px;
+}
